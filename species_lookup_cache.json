@@ -1,0 +1,2037 @@
+{
+  "AMERICAN BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus grandifolia",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "American beech"
+  },
+  "AMERICAN CHESTNUT": {
+    "source": "inat",
+    "sci_name": "Castanea dentata",
+    "genus": "Castanea",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "American chestnut"
+  },
+  "AMERICAN ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus americana",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "American elm"
+  },
+  "AMERICAN HORNBEAM": {
+    "source": "inat",
+    "sci_name": "Carpinus caroliniana",
+    "genus": "Carpinus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "American hornbeam"
+  },
+  "AMERICAN MOUNTAIN ASH": {
+    "source": "inat",
+    "sci_name": "Sorbus americana",
+    "genus": "Sorbus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "American mountain ash"
+  },
+  "AMUR CORK TREE": {
+    "source": "inat",
+    "sci_name": "Phellodendron amurense",
+    "genus": "Phellodendron",
+    "family": "Rutaceae",
+    "rank": "species",
+    "preferred_common_name": "Amur Corktree"
+  },
+  "AMUR MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer ginnala",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Amur Maple"
+  },
+  "ARMSTRONG COLUMNAR RED MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer rubrum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "red maple",
+    "lookup_query": "RED MAPLE"
+  },
+  "AUSTRIAN PINE": {
+    "source": "inat",
+    "sci_name": "Pinus nigra",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "black pine"
+  },
+  "AUTUMN PURPLE WHITE ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus americana",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "white ash",
+    "lookup_query": "WHITE ASH"
+  },
+  "BALSAM FIR": {
+    "source": "inat",
+    "sci_name": "Abies balsamea",
+    "genus": "Abies",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "balsam fir"
+  },
+  "BALSAM POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus trichocarpa",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "black cottonwood"
+  },
+  "BITTERNUT HICKORY": {
+    "source": "inat",
+    "sci_name": "Carya cordiformis",
+    "genus": "Carya",
+    "family": "Juglandaceae",
+    "rank": "species",
+    "preferred_common_name": "bitternut hickory"
+  },
+  "BLACK ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus nigra",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "black ash"
+  },
+  "BLACK CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus serotina",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "black cherry"
+  },
+  "BLACK LOCUST": {
+    "source": "inat",
+    "sci_name": "Robinia pseudoacacia",
+    "genus": "Robinia",
+    "family": "Fabaceae",
+    "rank": "species",
+    "preferred_common_name": "black locust"
+  },
+  "BLACK LOCUST (PURPLE ROBE)": {
+    "source": "inat",
+    "sci_name": "Robinia pseudoacacia",
+    "genus": "Robinia",
+    "family": "Fabaceae",
+    "rank": "species",
+    "preferred_common_name": "black locust",
+    "lookup_query": "BLACK LOCUST"
+  },
+  "BLACK MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer nigrum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "black maple"
+  },
+  "BLACK OAK": {
+    "source": "inat",
+    "sci_name": "Quercus velutina",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "black oak"
+  },
+  "BLACK WALNUT": {
+    "source": "inat",
+    "sci_name": "Juglans nigra",
+    "genus": "Juglans",
+    "family": "Juglandaceae",
+    "rank": "species",
+    "preferred_common_name": "eastern black walnut"
+  },
+  "BLACK WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix nigra",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "black willow"
+  },
+  "BLOODGOOD LONDON PLANE": {
+    "source": "gbif_search",
+    "sci_name": "Platanus acerifolia",
+    "genus": "Platanus",
+    "family": "Platanaceae",
+    "rank": "species",
+    "lookup_query": "LONDON PLANE"
+  },
+  "BUR OAK": {
+    "source": "inat",
+    "sci_name": "Quercus macrocarpa",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "bur oak"
+  },
+  "CANADIAN YEW": {
+    "source": "inat",
+    "sci_name": "Taxus canadensis",
+    "genus": "Taxus",
+    "family": "Taxaceae",
+    "rank": "species",
+    "preferred_common_name": "Canada yew"
+  },
+  "CHESTNUT OAK": {
+    "source": "inat",
+    "sci_name": "Quercus montana",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "chestnut oak"
+  },
+  "CHINESE CATALPA": {
+    "source": "inat",
+    "sci_name": "Catalpa ovata",
+    "genus": "Catalpa",
+    "family": "Bignoniaceae",
+    "rank": "species",
+    "preferred_common_name": "Chinese catalpa"
+  },
+  "CHINESE ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus parvifolia",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "Chinese elm"
+  },
+  "CHOKE CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus virginiana",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "chokecherry"
+  },
+  "CLEVELAND NORWAY MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer platanoides",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Norway maple",
+    "lookup_query": "NORWAY MAPLE"
+  },
+  "COLORADO BLUE SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea pungens",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "blue spruce"
+  },
+  "COLORADO SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea pungens",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "blue spruce"
+  },
+  "COLUMNAR NORWAY MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer platanoides",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Norway maple",
+    "lookup_query": "NORWAY MAPLE"
+  },
+  "COLUMNAR RED MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer rubrum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "red maple",
+    "lookup_query": "RED MAPLE"
+  },
+  "COLUMNAR SUGAR MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer saccharum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "sugar maple",
+    "lookup_query": "SUGAR MAPLE"
+  },
+  "COMMON LILAC": {
+    "source": "inat",
+    "sci_name": "Syringa vulgaris",
+    "genus": "Syringa",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "common lilac"
+  },
+  "COMMON WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix acmophylla",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "common Middle East willow"
+  },
+  "COMMON YEW": {
+    "source": "inat",
+    "sci_name": "Taxus baccata",
+    "genus": "Taxus",
+    "family": "Taxaceae",
+    "rank": "species",
+    "preferred_common_name": "common yew"
+  },
+  "COPPER BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus sylvatica",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "European beech"
+  },
+  "CORKSCREW WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix babylonica",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "weeping willow"
+  },
+  "CRACK WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix euxina",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "crack willow"
+  },
+  "EASTERN HEMLOCK": {
+    "source": "inat",
+    "sci_name": "Tsuga canadensis",
+    "genus": "Tsuga",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "eastern hemlock"
+  },
+  "EASTERN RED JUNIPER": {
+    "source": "inat",
+    "sci_name": "Juniperus virginiana",
+    "genus": "Juniperus",
+    "family": "Cupressaceae",
+    "rank": "species",
+    "preferred_common_name": "eastern redcedar",
+    "lookup_query": "RED JUNIPER"
+  },
+  "EASTERN WHITE CEDAR": {
+    "source": "inat",
+    "sci_name": "Thuja occidentalis",
+    "genus": "Thuja",
+    "family": "Cupressaceae",
+    "rank": "species",
+    "preferred_common_name": "northern whitecedar"
+  },
+  "EMERALD QUEEN NORWAY MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer platanoides",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Norway maple",
+    "lookup_query": "NORWAY MAPLE"
+  },
+  "EMPIRE WHITE ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus americana",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "white ash",
+    "lookup_query": "WHITE ASH"
+  },
+  "ENGLISH ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus minor",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "Field Elm"
+  },
+  "ENGLISH HAWTHORN": {
+    "source": "inat",
+    "sci_name": "Crataegus monogyna",
+    "genus": "Crataegus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "common hawthorn"
+  },
+  "ENGLISH OAK": {
+    "source": "inat",
+    "sci_name": "Quercus robur",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "English oak"
+  },
+  "ENGLISH WALNUT": {
+    "source": "inat",
+    "sci_name": "Juglans regia",
+    "genus": "Juglans",
+    "family": "Juglandaceae",
+    "rank": "species",
+    "preferred_common_name": "Persian walnut"
+  },
+  "EUROPEAN ALDER": {
+    "source": "inat",
+    "sci_name": "Alnus glutinosa",
+    "genus": "Alnus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "common alder"
+  },
+  "EUROPEAN BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus sylvatica",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "European beech"
+  },
+  "EUROPEAN BIRCH": {
+    "source": "inat",
+    "sci_name": "Betula pendula",
+    "genus": "Betula",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "silver birch"
+  },
+  "EUROPEAN BLUE BEECH": {
+    "source": "inat",
+    "sci_name": "Carpinus caroliniana",
+    "genus": "Carpinus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "American hornbeam",
+    "lookup_query": "BLUE BEECH"
+  },
+  "EUROPEAN LARCH": {
+    "source": "inat",
+    "sci_name": "Larix decidua",
+    "genus": "Larix",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "European larch"
+  },
+  "EUROPEAN MOUNTAIN ASH": {
+    "source": "inat",
+    "sci_name": "Sorbus aucuparia",
+    "genus": "Sorbus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "European mountain ash"
+  },
+  "FASTIGIA EUROPEAN HORNBEAM": {
+    "source": "inat",
+    "sci_name": "Carpinus betulus",
+    "genus": "Carpinus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "European Hornbeam",
+    "lookup_query": "EUROPEAN HORNBEAM"
+  },
+  "FLOWERING ALMOND": {
+    "source": "inat",
+    "sci_name": "Prunus glandulosa",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "Flowering Almond"
+  },
+  "FLOWERING CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus serrulata",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "Japanese Cherry"
+  },
+  "FLOWERING DOGWOOD": {
+    "source": "inat",
+    "sci_name": "Cornus florida",
+    "genus": "Cornus",
+    "family": "Cornaceae",
+    "rank": "species",
+    "preferred_common_name": "flowering dogwood"
+  },
+  "FRASER FIR": {
+    "source": "inat",
+    "sci_name": "Abies fraseri",
+    "genus": "Abies",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "Fraser fir"
+  },
+  "GINKGO": {
+    "source": "gbif",
+    "sci_name": "Ginkgo L.",
+    "genus": "Ginkgo",
+    "family": "Ginkgoaceae",
+    "rank": "genus"
+  },
+  "GINKGO BILBOA": {
+    "source": "gbif",
+    "sci_name": "Ginkgo biloba",
+    "genus": "Ginkgo",
+    "family": "Ginkgoaceae",
+    "rank": "species"
+  },
+  "GREEN ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus pennsylvanica",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "green ash"
+  },
+  "GREY DOGWOOD": {
+    "source": "inat",
+    "sci_name": "Cornus racemosa",
+    "genus": "Cornus",
+    "family": "Cornaceae",
+    "rank": "species",
+    "preferred_common_name": "gray dogwood"
+  },
+  "HEDGE MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer campestre",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "field maple"
+  },
+  "HIGHBUSH CRANBERRY": {
+    "source": "inat",
+    "sci_name": "Viburnum opulus",
+    "genus": "Viburnum",
+    "family": "Viburnaceae",
+    "rank": "species",
+    "preferred_common_name": "guelder-rose"
+  },
+  "IRONWOOD": {
+    "source": "inat",
+    "sci_name": "Carpinus caroliniana",
+    "genus": "Carpinus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "American hornbeam"
+  },
+  "IVORY SILK JAPANESE LILAC": {
+    "source": "inat",
+    "sci_name": "Syringa reticulata",
+    "genus": "Syringa",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "Japanese Tree Lilac",
+    "lookup_query": "JAPANESE LILAC"
+  },
+  "JACK PINE": {
+    "source": "inat",
+    "sci_name": "Pinus banksiana",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "Jack pine"
+  },
+  "JAPANESE MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer palmatum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Japanese maple"
+  },
+  "JAPANESE YEW": {
+    "source": "inat",
+    "sci_name": "Taxus cuspidata",
+    "genus": "Taxus",
+    "family": "Taxaceae",
+    "rank": "species",
+    "preferred_common_name": "Japanese yew"
+  },
+  "KENTUCKY COFFEE TREE": {
+    "source": "inat",
+    "sci_name": "Gymnocladus dioicus",
+    "genus": "Gymnocladus",
+    "family": "Fabaceae",
+    "rank": "species",
+    "preferred_common_name": "Kentucky coffeetree"
+  },
+  "KOREAN LILAC": {
+    "source": "inat",
+    "sci_name": "Syringa meyeri",
+    "genus": "Syringa",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "korean lilac"
+  },
+  "LABURNUM": {
+    "source": "gbif",
+    "sci_name": "Laburnum Fabr.",
+    "genus": "Laburnum",
+    "family": "Fabaceae",
+    "rank": "genus"
+  },
+  "LITTLELEAF LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia cordata",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "species",
+    "preferred_common_name": "Small-leaved Lime"
+  },
+  "LOMBARDY POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus nigra",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "Black Poplar"
+  },
+  "LONDON PLANE": {
+    "source": "gbif_search",
+    "sci_name": "Platanus acerifolia",
+    "genus": "Platanus",
+    "family": "Platanaceae",
+    "rank": "species",
+    "lookup_query": "LONDON PLANE"
+  },
+  "MANITOBA MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer negundo",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "box elder"
+  },
+  "MANITOU WHITE ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus americana",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "white ash",
+    "lookup_query": "WHITE ASH"
+  },
+  "MISC CEDAR": {
+    "source": "inat",
+    "sci_name": "Juniperus virginiana",
+    "genus": "Juniperus",
+    "family": "Cupressaceae",
+    "rank": "species",
+    "preferred_common_name": "eastern redcedar",
+    "lookup_query": "CEDAR"
+  },
+  "MOPHEAD MULBERRY": {
+    "source": "inat",
+    "sci_name": "Morus alba",
+    "genus": "Morus",
+    "family": "Moraceae",
+    "rank": "species",
+    "preferred_common_name": "white mulberry",
+    "lookup_query": "MULBERRY"
+  },
+  "MUGO PINE": {
+    "source": "inat",
+    "sci_name": "Pinus mugo",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "mountain pine"
+  },
+  "MULBERRY": {
+    "source": "inat",
+    "sci_name": "Morus alba",
+    "genus": "Morus",
+    "family": "Moraceae",
+    "rank": "species",
+    "preferred_common_name": "white mulberry"
+  },
+  "NATIVE BLUE BEECH": {
+    "source": "inat",
+    "sci_name": "Carpinus caroliniana",
+    "genus": "Carpinus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "American hornbeam",
+    "lookup_query": "BLUE BEECH"
+  },
+  "NORTHERN CATALPA": {
+    "source": "inat",
+    "sci_name": "Catalpa speciosa",
+    "genus": "Catalpa",
+    "family": "Bignoniaceae",
+    "rank": "species",
+    "preferred_common_name": "northern catalpa"
+  },
+  "NORWAY MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer platanoides",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Norway maple"
+  },
+  "NORWAY SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea abies",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "Norway spruce"
+  },
+  "OHIO BUCKEYE": {
+    "source": "inat",
+    "sci_name": "Aesculus glabra",
+    "genus": "Aesculus",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Ohio buckeye"
+  },
+  "PAPERBARK MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer griseum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Paperbark Maple"
+  },
+  "PIN CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus pensylvanica",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "fire cherry"
+  },
+  "PIN OAK": {
+    "source": "inat",
+    "sci_name": "Quercus palustris",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "pin oak"
+  },
+  "PITCH PINE": {
+    "source": "inat",
+    "sci_name": "Pinus rigida",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "pitch pine"
+  },
+  "PURPLE PLUM": {
+    "source": "inat",
+    "sci_name": "Prunus cerasifera",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "Cherry-plum"
+  },
+  "PURPLE SAND CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus cistena",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "Purple-leaved Sand Cherry"
+  },
+  "PUSSY WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix caprea",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "goat willow"
+  },
+  "RED ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus pennsylvanica",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "green ash"
+  },
+  "RED MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer rubrum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "red maple"
+  },
+  "RED MULBERRY": {
+    "source": "inat",
+    "sci_name": "Morus rubra",
+    "genus": "Morus",
+    "family": "Moraceae",
+    "rank": "species",
+    "preferred_common_name": "red mulberry"
+  },
+  "RED NORWAY MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer platanoides",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "Norway maple",
+    "lookup_query": "NORWAY MAPLE"
+  },
+  "RED OAK": {
+    "source": "inat",
+    "sci_name": "Quercus rubra",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "northern red oak"
+  },
+  "RED OSIER DOGWOOD": {
+    "source": "inat",
+    "sci_name": "Cornus sericea",
+    "genus": "Cornus",
+    "family": "Cornaceae",
+    "rank": "species",
+    "preferred_common_name": "red osier dogwood"
+  },
+  "RED PINE": {
+    "source": "inat",
+    "sci_name": "Pinus sylvestris",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "Scots pine"
+  },
+  "RIVER BIRCH": {
+    "source": "inat",
+    "sci_name": "Betula nigra",
+    "genus": "Betula",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "river birch"
+  },
+  "ROCK ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus thomasii",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "rock elm"
+  },
+  "ROYAL RED MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer rubrum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "red maple",
+    "lookup_query": "RED MAPLE"
+  },
+  "RUBY RED HORSECHESTNUT": {
+    "source": "gbif_search",
+    "sci_name": "Aesculus pavia",
+    "genus": "Aesculus",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "lookup_query": "RED HORSECHESTNUT"
+  },
+  "RUSSIAN OLIVE": {
+    "source": "inat",
+    "sci_name": "Elaeagnus angustifolia",
+    "genus": "Elaeagnus",
+    "family": "Elaeagnaceae",
+    "rank": "species",
+    "preferred_common_name": "Russian olive"
+  },
+  "SASSAFRAS": {
+    "source": "gbif",
+    "sci_name": "Sassafras J.Presl",
+    "genus": "Sassafras",
+    "family": "Lauraceae",
+    "rank": "genus"
+  },
+  "SAUCER MAGNOLIA": {
+    "source": "gbif_search",
+    "sci_name": "Magnolia soulangeana",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "rank": "species",
+    "lookup_query": "SAUCER MAGNOLIA"
+  },
+  "SCHUBERT CHOKE CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus virginiana",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "chokecherry",
+    "lookup_query": "CHOKE CHERRY"
+  },
+  "SCOTCH ELM": {
+    "source": "gbif_search",
+    "sci_name": "Ulmus glabra",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "lookup_query": "SCOTCH ELM"
+  },
+  "SCOTCH PINE": {
+    "source": "inat",
+    "sci_name": "Pinus sylvestris",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "Scots pine"
+  },
+  "SERBIAN SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea omorika",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "Serbian spruce"
+  },
+  "SERVICEBERRY": {
+    "source": "inat",
+    "sci_name": "Amelanchier alnifolia",
+    "genus": "Amelanchier",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "Saskatoon"
+  },
+  "SHAGBARK HICKORY": {
+    "source": "inat",
+    "sci_name": "Carya ovata",
+    "genus": "Carya",
+    "family": "Juglandaceae",
+    "rank": "species",
+    "preferred_common_name": "shagbark hickory"
+  },
+  "SHINGLE OAK": {
+    "source": "inat",
+    "sci_name": "Quercus imbricaria",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "shingle oak"
+  },
+  "SIBERIAN ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus pumila",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "Siberian elm"
+  },
+  "SILVER FIR": {
+    "source": "inat",
+    "sci_name": "Abies concolor",
+    "genus": "Abies",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "white fir"
+  },
+  "SILVER MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer saccharinum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "silver maple"
+  },
+  "STAGHORN SUMAC": {
+    "source": "inat",
+    "sci_name": "Rhus typhina",
+    "genus": "Rhus",
+    "family": "Anacardiaceae",
+    "rank": "species",
+    "preferred_common_name": "staghorn sumac"
+  },
+  "STAR MAGNOLIA": {
+    "source": "inat",
+    "sci_name": "Magnolia stellata",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "rank": "species",
+    "preferred_common_name": "star magnolia"
+  },
+  "SUGAR MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer saccharum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "sugar maple"
+  },
+  "SWAMP RED OAK": {
+    "source": "gbif_search",
+    "sci_name": "Quercus shumardii",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "lookup_query": "SWAMP RED OAK"
+  },
+  "SWAMP WHITE OAK": {
+    "source": "inat",
+    "sci_name": "Quercus bicolor",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "swamp white oak"
+  },
+  "SYCAMORE MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer pseudoplatanus",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "preferred_common_name": "sycamore maple"
+  },
+  "TARTARIAN MAPLE": {
+    "source": "gbif_search",
+    "sci_name": "Acer tataricum",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "species",
+    "lookup_query": "TARTARIAN MAPLE"
+  },
+  "TREE OF HEAVEN": {
+    "source": "inat",
+    "sci_name": "Ailanthus altissima",
+    "genus": "Ailanthus",
+    "family": "Simaroubaceae",
+    "rank": "species",
+    "preferred_common_name": "tree-of-heaven"
+  },
+  "TREE PAGODA": {
+    "source": "inat",
+    "sci_name": "Styphnolobium japonicum",
+    "genus": "Styphnolobium",
+    "family": "Fabaceae",
+    "rank": "species",
+    "preferred_common_name": "Japanese pagoda tree"
+  },
+  "TREMBLING POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus tremuloides",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "quaking aspen"
+  },
+  "TURKISH HAZEL": {
+    "source": "inat",
+    "sci_name": "Corylus colurna",
+    "genus": "Corylus",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "Turkish Hazel"
+  },
+  "WEEPING BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus sylvatica",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "European beech"
+  },
+  "WEEPING BIRCH": {
+    "source": "inat",
+    "sci_name": "Betula pendula",
+    "genus": "Betula",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "silver birch"
+  },
+  "WEEPING MULBERRY": {
+    "source": "inat",
+    "sci_name": "Morus alba",
+    "genus": "Morus",
+    "family": "Moraceae",
+    "rank": "species",
+    "preferred_common_name": "white mulberry",
+    "lookup_query": "MULBERRY"
+  },
+  "WEEPING WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix babylonica",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "weeping willow"
+  },
+  "WHITE ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus americana",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "species",
+    "preferred_common_name": "white ash"
+  },
+  "WHITE BIRCH": {
+    "source": "inat",
+    "sci_name": "Betula pendula",
+    "genus": "Betula",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "silver birch"
+  },
+  "WHITE ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus laevis",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "Fluttering Elm"
+  },
+  "WHITE FIR": {
+    "source": "inat",
+    "sci_name": "Abies concolor",
+    "genus": "Abies",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "white fir"
+  },
+  "WHITE MULBERRY": {
+    "source": "inat",
+    "sci_name": "Morus alba",
+    "genus": "Morus",
+    "family": "Moraceae",
+    "rank": "species",
+    "preferred_common_name": "white mulberry"
+  },
+  "WHITE OAK": {
+    "source": "inat",
+    "sci_name": "Quercus alba",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "species",
+    "preferred_common_name": "white oak"
+  },
+  "WHITE PINE": {
+    "source": "inat",
+    "sci_name": "Pinus strobus",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "eastern white pine"
+  },
+  "WHITE POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus alba",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "white poplar"
+  },
+  "WHITE SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea glauca",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "species",
+    "preferred_common_name": "white spruce"
+  },
+  "WHITE WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix alba",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "species",
+    "preferred_common_name": "white willow"
+  },
+  "WYCH ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus glabra",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "species",
+    "preferred_common_name": "Wych Elm"
+  },
+  "YELLOW BIRCH": {
+    "source": "inat",
+    "sci_name": "Betula alleghaniensis",
+    "genus": "Betula",
+    "family": "Betulaceae",
+    "rank": "species",
+    "preferred_common_name": "yellow birch"
+  },
+  "YELLOW WOOD": {
+    "source": "inat",
+    "sci_name": "Oxalis corniculata",
+    "genus": "Oxalis",
+    "family": "Oxalidaceae",
+    "rank": "species",
+    "preferred_common_name": "Creeping Woodsorrel"
+  },
+  "COLORADO GREEN SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "genus",
+    "preferred_common_name": "spruces",
+    "lookup_query": "SPRUCE"
+  },
+  "DWARF SPRUCE": {
+    "source": "inat",
+    "sci_name": "Picea",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "genus",
+    "preferred_common_name": "spruces",
+    "lookup_query": "SPRUCE"
+  },
+  "ELM COMMENDATION": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM"
+  },
+  "ELM PROSPECTOR": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM"
+  },
+  "ENGLISH OAK COLUMNAR": {
+    "source": "inat",
+    "sci_name": "Quercus",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "genus",
+    "preferred_common_name": "oaks",
+    "lookup_query": "OAK"
+  },
+  "ENGLISH OAK FASTIGIATA": {
+    "source": "inat",
+    "sci_name": "Quercus",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "genus",
+    "preferred_common_name": "oaks",
+    "lookup_query": "OAK"
+  },
+  "GLENLEVEN LILAC": {
+    "source": "gbif_search",
+    "sci_name": "Lilac",
+    "genus": "Lilac",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "lookup_query": "LILAC"
+  },
+  "GLENLEVEN LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "genus",
+    "preferred_common_name": "lindens, basswoods, and lime trees",
+    "lookup_query": "LINDEN"
+  },
+  "JAMES MCFARLANE LILAC": {
+    "source": "gbif_search",
+    "sci_name": "Lilac",
+    "genus": "Lilac",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "lookup_query": "LILAC"
+  },
+  "KWANZAN CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "plums, cherries, and allies",
+    "lookup_query": "CHERRY"
+  },
+  "MINUET LILAC": {
+    "source": "gbif_search",
+    "sci_name": "Lilac",
+    "genus": "Lilac",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "lookup_query": "LILAC"
+  },
+  "PAUL'S SCARLET HAWTHORN": {
+    "source": "inat",
+    "sci_name": "Crataegus coccinea",
+    "genus": "Crataegus",
+    "family": "Rosaceae",
+    "rank": "species",
+    "preferred_common_name": "Scarlet Hawthorn",
+    "lookup_query": "SCARLET HAWTHORN"
+  },
+  "PURPLE BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "genus",
+    "preferred_common_name": "beeches",
+    "lookup_query": "BEECH"
+  },
+  "SILVER QUEEN MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "TREE LILAC": {
+    "source": "gbif_search",
+    "sci_name": "Syringa reticulata",
+    "genus": "Syringa",
+    "family": "Oleaceae",
+    "rank": "species",
+    "lookup_query": "TREE LILAC"
+  },
+  "WHITE ASH KLEINBURG": {
+    "source": "inat",
+    "sci_name": "Fraxinus",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "preferred_common_name": "ashes",
+    "lookup_query": "ASH"
+  },
+  "ACCOLADE ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM"
+  },
+  "APPLE CRAB": {
+    "source": "inat",
+    "sci_name": "Malus",
+    "genus": "Malus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "apples and crabapples",
+    "lookup_query": "APPLE CRAB"
+  },
+  "ASH SPP.": {
+    "source": "inat",
+    "sci_name": "Fraxinus",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "preferred_common_name": "ashes",
+    "lookup_query": "ASH ."
+  },
+  "AUTUMN BLAZE MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "BASSWOOD LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "genus",
+    "preferred_common_name": "lindens, basswoods, and lime trees",
+    "lookup_query": "BASSWOOD LINDEN"
+  },
+  "BURNING BUSH": {
+    "source": "inat",
+    "sci_name": "Euonymus",
+    "genus": "Euonymus",
+    "family": "Celastraceae",
+    "rank": "genus",
+    "preferred_common_name": "spindles",
+    "lookup_query": "BURNING BUSH"
+  },
+  "BUTTERNUT WALNUT": {
+    "source": "inat",
+    "sci_name": "Juglans",
+    "genus": "Juglans",
+    "family": "Juglandaceae",
+    "rank": "genus",
+    "preferred_common_name": "Walnuts",
+    "lookup_query": "WALNUT"
+  },
+  "CHERRY": {
+    "source": "inat",
+    "sci_name": "Prunus",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "plums, cherries, and allies",
+    "lookup_query": "CHERRY"
+  },
+  "CHINESE LILAC": {
+    "source": "inat",
+    "sci_name": "Syringa",
+    "genus": "Syringa",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "preferred_common_name": "Lilacs",
+    "lookup_query": "CHINESE LILAC"
+  },
+  "COMMON ZELKOVA": {
+    "source": "inat",
+    "sci_name": "Zelkova",
+    "genus": "Zelkova",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "Zelkovas",
+    "lookup_query": "ZELKOVA"
+  },
+  "CORK TREE": {
+    "source": "inat",
+    "sci_name": "Commiphora",
+    "genus": "Commiphora",
+    "family": "Burseraceae",
+    "rank": "genus",
+    "preferred_common_name": "corkwoods",
+    "lookup_query": "CORK TREE"
+  },
+  "COTTONWOOD POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "genus",
+    "preferred_common_name": "poplars, cottonwoods, and aspens",
+    "lookup_query": "COTTONWOOD POPLAR"
+  },
+  "CRIMSON KING MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "DEBORAH MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "DOUGLAS FIR": {
+    "source": "inat",
+    "sci_name": "Pseudotsuga",
+    "genus": "Pseudotsuga",
+    "family": "Pinaceae",
+    "rank": "genus",
+    "preferred_common_name": "Douglas-firs",
+    "lookup_query": "DOUGLAS FIR"
+  },
+  "ELM SPP.": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM ."
+  },
+  "FALSE CYPRUS": {
+    "source": "inat",
+    "sci_name": "Chamaecyparis",
+    "genus": "Chamaecyparis",
+    "family": "Cupressaceae",
+    "rank": "genus",
+    "preferred_common_name": "False Cypress",
+    "lookup_query": "FALSE CYPRESS"
+  },
+  "GLOBE MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "GOLD FLAME SPRIREA": {
+    "source": "inat",
+    "sci_name": "Spiraea",
+    "genus": "Spiraea",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "meadowsweets",
+    "lookup_query": "SPIRAEA"
+  },
+  "GREEN VASE ZERKOVA": {
+    "source": "inat",
+    "sci_name": "Zelkova",
+    "genus": "Zelkova",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "Zelkovas",
+    "lookup_query": "ZELKOVA"
+  },
+  "GREENSPIRE LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "genus",
+    "preferred_common_name": "lindens, basswoods, and lime trees",
+    "lookup_query": "LINDEN"
+  },
+  "HARLEQUIN MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "HAWTHORN SPP": {
+    "source": "inat",
+    "sci_name": "Crataegus",
+    "genus": "Crataegus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "hawthorns",
+    "lookup_query": "HAWTHORN"
+  },
+  "HOMESTEAD ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM"
+  },
+  "HONEY LOCUST": {
+    "source": "inat",
+    "sci_name": "Gleditsia",
+    "genus": "Gleditsia",
+    "family": "Fabaceae",
+    "rank": "genus",
+    "preferred_common_name": "honey locusts",
+    "lookup_query": "HONEY LOCUST"
+  },
+  "HORSE CHESTNUT": {
+    "source": "inat",
+    "sci_name": "Aesculus",
+    "genus": "Aesculus",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "buckeyes and horse-chestnuts",
+    "lookup_query": "HORSE CHESTNUT"
+  },
+  "JAPANESE KATSURA": {
+    "source": "inat",
+    "sci_name": "Cercidiphyllum",
+    "genus": "Cercidiphyllum",
+    "family": "Cercidiphyllaceae",
+    "rank": "genus",
+    "preferred_common_name": null,
+    "lookup_query": "KATSURA"
+  },
+  "JUNIPER": {
+    "source": "inat",
+    "sci_name": "Juniperus",
+    "genus": "Juniperus",
+    "family": "Cupressaceae",
+    "rank": "genus",
+    "preferred_common_name": "junipers",
+    "lookup_query": "JUNIPER"
+  },
+  "KARPICK MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "LARGETOOTH ASPEN POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "genus",
+    "preferred_common_name": "poplars, cottonwoods, and aspens",
+    "lookup_query": "ASPEN POPLAR"
+  },
+  "LEGACY MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "genus",
+    "preferred_common_name": "lindens, basswoods, and lime trees",
+    "lookup_query": "LINDEN"
+  },
+  "MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "METASEGOIO DAWN REDWOOD": {
+    "source": "inat",
+    "sci_name": "Metasequoia",
+    "genus": "Metasequoia",
+    "family": "Cupressaceae",
+    "rank": "genus",
+    "preferred_common_name": "dawn redwoods",
+    "lookup_query": "DAWN REDWOOD"
+  },
+  "MISC PINE": {
+    "source": "inat",
+    "sci_name": "Pinus",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "rank": "genus",
+    "preferred_common_name": "pines",
+    "lookup_query": "PINE"
+  },
+  "MISC POPLAR": {
+    "source": "inat",
+    "sci_name": "Populus",
+    "genus": "Populus",
+    "family": "Salicaceae",
+    "rank": "genus",
+    "preferred_common_name": "poplars, cottonwoods, and aspens",
+    "lookup_query": "POPLAR"
+  },
+  "MISC WALNUT": {
+    "source": "inat",
+    "sci_name": "Juglans",
+    "genus": "Juglans",
+    "family": "Juglandaceae",
+    "rank": "genus",
+    "preferred_common_name": "Walnuts",
+    "lookup_query": "WALNUT"
+  },
+  "MISC WILLOW": {
+    "source": "inat",
+    "sci_name": "Salix",
+    "genus": "Salix",
+    "family": "Salicaceae",
+    "rank": "genus",
+    "preferred_common_name": "Willows",
+    "lookup_query": "WILLOW"
+  },
+  "MOP HEAD CATALPA": {
+    "source": "inat",
+    "sci_name": "Catalpa",
+    "genus": "Catalpa",
+    "family": "Bignoniaceae",
+    "rank": "genus",
+    "preferred_common_name": "Catalpas",
+    "lookup_query": "CATALPA"
+  },
+  "NEWPORT PLUM": {
+    "source": "inat",
+    "sci_name": "Prunus",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "plums, cherries, and allies",
+    "lookup_query": "PLUM"
+  },
+  "NORWAY SCHWENDLER MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "NORWEGIAN SUNSET MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "OAK SPP.": {
+    "source": "inat",
+    "sci_name": "Quercus",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "rank": "genus",
+    "preferred_common_name": "oaks",
+    "lookup_query": "OAK ."
+  },
+  "PATMORE ASH": {
+    "source": "inat",
+    "sci_name": "Fraxinus",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "rank": "genus",
+    "preferred_common_name": "ashes",
+    "lookup_query": "ASH"
+  },
+  "PIONEER ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM"
+  },
+  "PROFUSION CRAB APPLE": {
+    "source": "inat",
+    "sci_name": "Malus",
+    "genus": "Malus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "apples and crabapples",
+    "lookup_query": "CRAB APPLE"
+  },
+  "PYRAMIDAL BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "genus",
+    "preferred_common_name": "beeches",
+    "lookup_query": "BEECH"
+  },
+  "RED SPLENDOR CRAB APPLE": {
+    "source": "inat",
+    "sci_name": "Malus",
+    "genus": "Malus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "apples and crabapples",
+    "lookup_query": "CRAB APPLE"
+  },
+  "REDMAN LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "genus",
+    "preferred_common_name": "lindens, basswoods, and lime trees",
+    "lookup_query": "LINDEN"
+  },
+  "REDMOND LINDEN": {
+    "source": "inat",
+    "sci_name": "Tilia",
+    "genus": "Tilia",
+    "family": "Malvaceae",
+    "rank": "genus",
+    "preferred_common_name": "lindens, basswoods, and lime trees",
+    "lookup_query": "LINDEN"
+  },
+  "ROYALTY CRAB APPLE": {
+    "source": "inat",
+    "sci_name": "Malus",
+    "genus": "Malus",
+    "family": "Rosaceae",
+    "rank": "genus",
+    "preferred_common_name": "apples and crabapples",
+    "lookup_query": "CRAB APPLE"
+  },
+  "SENTRY CRIMSON KING MAPLE": {
+    "source": "inat",
+    "sci_name": "Acer",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "rank": "genus",
+    "preferred_common_name": "maples",
+    "lookup_query": "MAPLE"
+  },
+  "SHADEMASTER LOCUST": {
+    "source": "inat",
+    "sci_name": "Robinia",
+    "genus": "Robinia",
+    "family": "Fabaceae",
+    "rank": "genus",
+    "preferred_common_name": "Locust Trees",
+    "lookup_query": "LOCUST"
+  },
+  "SKYLINE LOCUST": {
+    "source": "inat",
+    "sci_name": "Robinia",
+    "genus": "Robinia",
+    "family": "Fabaceae",
+    "rank": "genus",
+    "preferred_common_name": "Locust Trees",
+    "lookup_query": "LOCUST"
+  },
+  "SMOKE TREE": {
+    "source": "inat",
+    "sci_name": "Psorothamnus",
+    "genus": "Psorothamnus",
+    "family": "Fabaceae",
+    "rank": "genus",
+    "preferred_common_name": "Indigobushes and Smoke Trees",
+    "lookup_query": "SMOKE TREE"
+  },
+  "SPRUCE SPP.": {
+    "source": "inat",
+    "sci_name": "Picea",
+    "genus": "Picea",
+    "family": "Pinaceae",
+    "rank": "genus",
+    "preferred_common_name": "spruces",
+    "lookup_query": "SPRUCE ."
+  },
+  "SUNBURST HONEY LOCUST": {
+    "source": "inat",
+    "sci_name": "Gleditsia",
+    "genus": "Gleditsia",
+    "family": "Fabaceae",
+    "rank": "genus",
+    "preferred_common_name": "honey locusts",
+    "lookup_query": "HONEY LOCUST"
+  },
+  "SYCAMORE PLANE": {
+    "source": "inat",
+    "sci_name": "Platanus",
+    "genus": "Platanus",
+    "family": "Platanaceae",
+    "rank": "genus",
+    "preferred_common_name": "planes",
+    "lookup_query": "PLANE"
+  },
+  "TRICOLOUR BEECH": {
+    "source": "inat",
+    "sci_name": "Fagus",
+    "genus": "Fagus",
+    "family": "Fagaceae",
+    "rank": "genus",
+    "preferred_common_name": "beeches",
+    "lookup_query": "BEECH"
+  },
+  "TRIUMPH ELM": {
+    "source": "inat",
+    "sci_name": "Ulmus",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "rank": "genus",
+    "preferred_common_name": "elms",
+    "lookup_query": "ELM"
+  },
+  "TULIP TREE": {
+    "source": "inat",
+    "sci_name": "Liriodendron",
+    "genus": "Liriodendron",
+    "family": "Magnoliaceae",
+    "rank": "genus",
+    "preferred_common_name": "Tulip trees",
+    "lookup_query": "TULIP TREE"
+  },
+  "WEEPING FALSE CYPRUS": {
+    "source": "inat",
+    "sci_name": "Chamaecyparis",
+    "genus": "Chamaecyparis",
+    "family": "Cupressaceae",
+    "rank": "genus",
+    "preferred_common_name": "False Cypress",
+    "lookup_query": "FALSE CYPRESS"
+  },
+  "AMERICAN HAZEL": {
+    "sci_name": "Corylus americana",
+    "genus": "Corylus",
+    "family": "Betulaceae",
+    "source": "manual",
+    "lookup_query": "AMERICAN HAZEL"
+  },
+  "APPLE": {
+    "sci_name": "Malus domestica",
+    "genus": "Malus",
+    "family": "Rosaceae",
+    "source": "manual",
+    "lookup_query": "APPLE"
+  },
+  "BLUE ASH": {
+    "sci_name": "Fraxinus quadrangulata",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "source": "manual",
+    "lookup_query": "BLUE ASH"
+  },
+  "BRADFORD PEAR": {
+    "sci_name": "Pyrus calleryana",
+    "genus": "Pyrus",
+    "family": "Rosaceae",
+    "source": "manual",
+    "lookup_query": "BRADFORD PEAR"
+  },
+  "BUCKHORN": {
+    "sci_name": "Rhamnus cathartica",
+    "genus": "Rhamnus",
+    "family": "Rhamnaceae",
+    "source": "manual",
+    "lookup_query": "BUCKHORN"
+  },
+  "CAROLINA POPLAR": {
+    "source": "gbif_search",
+    "sci_name": "Populus canadensis",
+    "genus": null,
+    "family": "Salicaceae",
+    "rank": "species",
+    "lookup_query": "CAROLINA POPLAR"
+  },
+  "CHANTICLEER PEAR": {
+    "sci_name": "Pyrus calleryana",
+    "genus": "Pyrus",
+    "family": "Rosaceae",
+    "source": "manual",
+    "lookup_query": "CHANTICLEER PEAR"
+  },
+  "COMMON APPLE": {
+    "sci_name": "Malus domestica",
+    "genus": "Malus",
+    "family": "Rosaceae",
+    "source": "manual",
+    "lookup_query": "COMMON APPLE"
+  },
+  "EUROPEAN ASH": {
+    "sci_name": "Fraxinus excelsior",
+    "genus": "Fraxinus",
+    "family": "Oleaceae",
+    "source": "manual",
+    "lookup_query": "EUROPEAN ASH"
+  },
+  "FLOWERING CRAB APPLE": {
+    "source": "gbif_search",
+    "sci_name": "Malus floribunda",
+    "genus": null,
+    "family": "Rosaceae",
+    "rank": "species",
+    "lookup_query": "FLOWERING CRAB APPLE"
+  },
+  "FREEMANII MARMO": {
+    "sci_name": "Acer x freemanii 'Marmo'",
+    "genus": "Acer",
+    "family": "Sapindaceae",
+    "source": "manual",
+    "lookup_query": "FREEMANII MARMO"
+  },
+  "MISS KIM LILAC": {
+    "source": "gbif_search",
+    "sci_name": "Syringa patula",
+    "genus": null,
+    "family": "Oleaceae",
+    "rank": "species",
+    "lookup_query": "MISS KIM LILAC"
+  },
+  "NATIVE HACKBERRY": {
+    "sci_name": "Celtis occidentalis",
+    "genus": "Celtis",
+    "family": "Cannabaceae",
+    "source": "manual",
+    "lookup_query": "HACKBERRY"
+  },
+  "OAKLEAF MOUNTAIN ASH": {
+    "source": "gbif_search",
+    "sci_name": "Sorbus hybrida",
+    "genus": null,
+    "family": "Rosaceae",
+    "rank": "species",
+    "lookup_query": "OAKLEAF MOUNTAIN ASH"
+  },
+  "ORNAMENTAL PEAR": {
+    "sci_name": "Pyrus calleryana",
+    "genus": "Pyrus",
+    "family": "Rosaceae",
+    "source": "manual",
+    "lookup_query": "ORNAMENTAL PEAR"
+  },
+  "PARK ROYAL": {
+    "sci_name": "Ulmus pumila 'Park Royal'",
+    "genus": "Ulmus",
+    "family": "Ulmaceae",
+    "source": "manual",
+    "lookup_query": "PARK ROYAL"
+  },
+  "PEA SHRUB": {
+    "sci_name": "Caragana arborescens",
+    "genus": "Caragana",
+    "family": "Fabaceae",
+    "source": "manual",
+    "lookup_query": "PEA SHRUB"
+  },
+  "RED BUD": {
+    "sci_name": "Cercis canadensis",
+    "genus": "Cercis",
+    "family": "Fabaceae",
+    "source": "manual",
+    "lookup_query": "RED BUD"
+  },
+  "SWEET GUM": {
+    "sci_name": "Liquidambar styraciflua",
+    "genus": "Liquidambar",
+    "family": "Hamamelidaceae",
+    "source": "manual",
+    "lookup_query": "SWEET GUM"
+  },
+  "TAMARACK": {
+    "sci_name": "Larix laricina",
+    "genus": "Larix",
+    "family": "Pinaceae",
+    "source": "manual",
+    "lookup_query": "TAMARACK"
+  }
+}

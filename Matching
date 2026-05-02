@@ -1,0 +1,641 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { FileBlob, SpreadsheetFile } from "@oai/artifact-tool";
+
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+
+const inputPath = "C:/Users/jagua/Dropbox/Allometric Equation/2. individual trees.xlsx";
+const uniqueNamesPath = path.join(__dirname, "unique_botdesc.txt");
+const outputDir = path.join(__dirname, "outputs", "individual_trees_with_equations");
+const outputPath = path.join(outputDir, "3. individual trees with allometric equations.xlsx");
+
+
+const mixedHardwoodTaxon =
+  "Cornaceae/Ericaceae/Lauraceae/Platanaceae/Rosaceae/Ulmaceae";
+
+
+const citation =
+  "Chojnacky, Heath, and Jenkins (2014), Forestry 87(1):129-151, doi:10.1093/forestry/cpt053";
+
+
+const table5Rows = [
+  { taxon: "Abies < 0.35 spg", b0: -2.3123, b1: 2.3482, diameterVar: "dbh" },
+  { taxon: "Abies >= 0.35 spg", b0: -3.1774, b1: 2.6426, diameterVar: "dbh" },
+  { taxon: "Cupressaceae < 0.30 spg", b0: -1.9615, b1: 2.1063, diameterVar: "dbh" },
+  { taxon: "Cupressaceae 0.30-0.39 spg", b0: -2.7765, b1: 2.4195, diameterVar: "dbh" },
+  { taxon: "Cupressaceae >= 0.40 spg", b0: -2.6327, b1: 2.4757, diameterVar: "dbh" },
+  { taxon: "Larix", b0: -2.3012, b1: 2.3853, diameterVar: "dbh" },
+  { taxon: "Picea < 0.35 spg", b0: -3.03, b1: 2.5567, diameterVar: "dbh" },
+  { taxon: "Picea >= 0.35 spg", b0: -2.1364, b1: 2.3233, diameterVar: "dbh" },
+  { taxon: "Pinus < 0.45 spg", b0: -2.6177, b1: 2.4638, diameterVar: "dbh" },
+  { taxon: "Pinus >= 0.45 spg", b0: -3.0506, b1: 2.6465, diameterVar: "dbh" },
+  { taxon: "Pseudotsuga", b0: -2.4623, b1: 2.4852, diameterVar: "dbh" },
+  { taxon: "Tsuga < 0.40 spg", b0: -2.348, b1: 2.3876, diameterVar: "dbh" },
+  { taxon: "Tsuga >= 0.40 spg", b0: -2.9208, b1: 2.5697, diameterVar: "dbh" },
+  { taxon: "Aceraceae < 0.50 spg", b0: -2.047, b1: 2.3852, diameterVar: "dbh" },
+  { taxon: "Aceraceae >= 0.50 spg", b0: -1.8011, b1: 2.3852, diameterVar: "dbh" },
+  { taxon: "Betulaceae < 0.40 spg", b0: -2.5932, b1: 2.5349, diameterVar: "dbh" },
+  { taxon: "Betulaceae 0.40-0.49 spg", b0: -2.2271, b1: 2.4513, diameterVar: "dbh" },
+  { taxon: "Betulaceae 0.50-0.59 spg", b0: -1.8096, b1: 2.348, diameterVar: "dbh" },
+  { taxon: "Betulaceae >= 0.60 spg", b0: -2.2652, b1: 2.5349, diameterVar: "dbh" },
+  { taxon: mixedHardwoodTaxon, b0: -2.2118, b1: 2.4133, diameterVar: "dbh" },
+  { taxon: "Fabaceae/Juglandaceae, Carya", b0: -2.5095, b1: 2.6175, diameterVar: "dbh" },
+  { taxon: "Fabaceae/Juglandaceae, other", b0: -2.5095, b1: 2.5437, diameterVar: "dbh" },
+  { taxon: "Fagaceae, deciduous", b0: -2.0705, b1: 2.441, diameterVar: "dbh" },
+  { taxon: "Fagaceae, evergreen", b0: -2.2198, b1: 2.441, diameterVar: "dbh" },
+  { taxon: "Hamamelidaceae", b0: -2.639, b1: 2.5466, diameterVar: "dbh" },
+  { taxon: "Hippocastanaceae/Tiliaceae", b0: -2.4108, b1: 2.4177, diameterVar: "dbh" },
+  { taxon: "Magnoliaceae", b0: -2.5497, b1: 2.5011, diameterVar: "dbh" },
+  { taxon: "Oleaceae < 0.55 spg", b0: -2.0314, b1: 2.3524, diameterVar: "dbh" },
+  { taxon: "Oleaceae >= 0.55 spg", b0: -1.8384, b1: 2.3524, diameterVar: "dbh" },
+  { taxon: "Salicaceae < 0.35 spg", b0: -2.6863, b1: 2.4561, diameterVar: "dbh" },
+  { taxon: "Salicaceae >= 0.35 spg", b0: -2.4441, b1: 2.4561, diameterVar: "dbh" },
+];
+
+
+const equationByTaxon = new Map(
+  table5Rows.map((row) => [
+    row.taxon,
+    `=EXP(${row.b0.toFixed(4)} + ${row.b1.toFixed(4)}*LN(diameter_cm))`,
+  ]),
+);
+
+
+const noteByTaxon = new Map(
+  table5Rows.map((row) => [
+    row.taxon,
+    row.diameterVar === "dbh"
+      ? "Table 5 dbh-based equation."
+      : "Table 5 drc-based equation.",
+  ]),
+);
+
+
+function mapBotdesc(rawName) {
+  const name = rawName.trim();
+  const n = name.toUpperCase();
+
+
+  const direct = (taxon, method, note = "") => ({
+    botdesc: name,
+    taxon,
+    equation: equationByTaxon.get(taxon),
+    method,
+    note: note || noteByTaxon.get(taxon),
+    source: citation,
+  });
+
+
+  if (n === "PARK ROYAL") {
+    return direct(
+      mixedHardwoodTaxon,
+      "Cultivar to species fallback",
+      "Mapped to Siberian elm cultivar Ulmus pumila 'Park Royal'; used mixed hardwood equation via elm/Ulmaceae affinity.",
+    );
+  }
+
+
+  // Priority rules: must run BEFORE the broader substring rules below so that
+  // names like 'BLUE BEECH', 'HORSE CHESTNUT', or 'OAKLEAF MOUNTAIN ASH' aren't
+  // accidentally captured by the OAK / BEECH / CHESTNUT rule, and 'GINKGO'
+  // (a gymnosperm) isn't routed to the mixed hardwood equation.
+  if (n.includes("HORSE CHESTNUT") || n.includes("HORSECHESTNUT")) {
+    return direct(
+      "Hippocastanaceae/Tiliaceae",
+      "Family fallback",
+      "Aesculus (Hippocastanaceae); kept ahead of the CHESTNUT rule so it isn't routed to Fagaceae.",
+    );
+  }
+  if (n.includes("BLUE BEECH")) {
+    return direct(
+      "Betulaceae >= 0.60 spg",
+      "Family fallback",
+      "Carpinus caroliniana (Betulaceae); kept ahead of the BEECH rule so it isn't routed to Fagaceae.",
+    );
+  }
+  if (n.includes("MOUNTAIN ASH")) {
+    return direct(
+      mixedHardwoodTaxon,
+      "Family fallback",
+      "Sorbus (Rosaceae) mapped to the mixed hardwood equation; kept ahead of the OAK rule so 'OAKLEAF MOUNTAIN ASH' isn't routed to Fagaceae.",
+    );
+  }
+  if (n.includes("GINKGO")) {
+    return direct(
+      "Pseudotsuga",
+      "Gymnosperm family fallback",
+      "Ginkgoaceae has no equation in Table 5; using the paper's gymnosperm-fallback approach (as it does for Taxaceae).",
+    );
+  }
+
+
+  if (n.includes("BALSAM FIR") || n.includes("FRASER FIR")) {
+    return direct("Abies < 0.35 spg", "Direct species/common-name match");
+  }
+  if (n.includes("WHITE FIR") || n.includes("SILVER FIR")) {
+    return direct("Abies >= 0.35 spg", "Direct species/common-name match");
+  }
+  if (n.includes("DOUGLAS FIR")) {
+    return direct("Pseudotsuga", "Direct species/common-name match");
+  }
+  if (n.includes("EASTERN HEMLOCK")) {
+    return direct("Tsuga < 0.40 spg", "Direct species/common-name match");
+  }
+  if (n.includes("TAMARACK") || n.includes("LARCH")) {
+    return direct("Larix", "Direct genus/common-name match");
+  }
+  if (n.includes("YEW")) {
+    return direct(
+      "Pseudotsuga",
+      "Paper fallback for missing conifer family",
+      "Taxaceae is not modeled directly in the paper; the paper suggests using the Pseudotsuga equation for Taxaceae.",
+    );
+  }
+  if (n.includes("DAWN REDWOOD")) {
+    return direct(
+      "Cupressaceae 0.30-0.39 spg",
+      "Family fallback",
+      "Mapped dawn redwood to Cupressaceae mid-specific-gravity group.",
+    );
+  }
+  if (n.includes("FALSE CYPRUS")) {
+    return direct(
+      "Cupressaceae >= 0.40 spg",
+      "Family fallback",
+      "Mapped false cypress/Chamaecyparis type to high-specific-gravity Cupressaceae group.",
+    );
+  }
+  if (n.includes("EASTERN WHITE CEDAR")) {
+    return direct("Cupressaceae < 0.30 spg", "Direct species/common-name match");
+  }
+  if (n.includes("EASTERN RED JUNIPER")) {
+    return direct("Cupressaceae >= 0.40 spg", "Direct species/common-name match");
+  }
+  if (n.includes("JUNIPER")) {
+    return direct(
+      "Cupressaceae >= 0.40 spg",
+      "Genus fallback",
+      "Mapped generic juniper to the dbh-based Cupressaceae >= 0.40 group rather than woodland drc equations.",
+    );
+  }
+  if (n.includes("CEDAR")) {
+    return direct(
+      "Cupressaceae 0.30-0.39 spg",
+      "Family fallback",
+      "Generic cedar entry mapped to Cupressaceae mid-specific-gravity group.",
+    );
+  }
+
+
+  if (
+    n.includes("COLORADO BLUE SPRUCE") ||
+    n.includes("COLORADO GREEN SPRUCE") ||
+    n.includes("COLORADO SPRUCE")
+  ) {
+    return direct("Picea >= 0.35 spg", "Species/common-name fallback");
+  }
+  if (
+    n.includes("WHITE SPRUCE") ||
+    n.includes("NORWAY SPRUCE") ||
+    n.includes("SERBIAN SPRUCE") ||
+    n.includes("DWARF SPRUCE") ||
+    n.includes("SPRUCE SPP")
+  ) {
+    return direct("Picea >= 0.35 spg", "Genus/species fallback");
+  }
+  if (n.includes("SPRUCE")) {
+    return direct("Picea >= 0.35 spg", "Genus fallback");
+  }
+
+
+  if (n.includes("AUSTRIAN PINE") || n.includes("PITCH PINE") || n.includes("SCOTCH PINE")) {
+    return direct("Pinus >= 0.45 spg", "Species/common-name fallback");
+  }
+  if (
+    n.includes("JACK PINE") ||
+    n.includes("WHITE PINE") ||
+    n.includes("MISC PINE") ||
+    n.includes("MUGO PINE") ||
+    n.includes("RED PINE")
+  ) {
+    return direct("Pinus < 0.45 spg", "Species/common-name fallback");
+  }
+  if (n.includes("PINE")) {
+    return direct("Pinus < 0.45 spg", "Genus fallback");
+  }
+
+
+  if (
+    n.includes("KARPICK MAPLE") ||
+    n.includes("RED MAPLE") ||
+    n.includes("AUTUMN BLAZE MAPLE") ||
+    n.includes("FREEMANII MARMO") ||
+    n.includes("SILVER MAPLE") ||
+    n.includes("MANITOBA MAPLE")
+  ) {
+    return direct("Aceraceae < 0.50 spg", "Species/cultivar fallback");
+  }
+  if (
+    n.includes("ROYAL RED MAPLE") ||
+    n.includes("RED NORWAY MAPLE") ||
+    n.includes("NORWAY MAPLE") ||
+    n.includes("SCHWENDLER") ||
+    n.includes("CRIMSON KING MAPLE") ||
+    n.includes("DEBORAH MAPLE") ||
+    n.includes("NORWEGIAN SUNSET MAPLE") ||
+    n.includes("GLOBE MAPLE") ||
+    n.includes("CLEVELAND NORWAY MAPLE") ||
+    n.includes("HARLEQUIN MAPLE")
+  ) {
+    return direct("Aceraceae >= 0.50 spg", "Species/cultivar fallback");
+  }
+  if (
+    n.includes("SUGAR MAPLE") ||
+    n.includes("BLACK MAPLE") ||
+    n.includes("HEDGE MAPLE") ||
+    n.includes("AMUR MAPLE") ||
+    n.includes("JAPANESE MAPLE") ||
+    n.includes("PAPERBARK MAPLE") ||
+    n.includes("SYCAMORE MAPLE") ||
+    n.includes("TARTARIAN MAPLE") ||
+    n.includes("LEGACY MAPLE")
+  ) {
+    return direct("Aceraceae >= 0.50 spg", "Species/cultivar fallback");
+  }
+  if (n === "MAPLE") {
+    return direct(
+      "Aceraceae >= 0.50 spg",
+      "Family fallback",
+      "Generic maple entry mapped to the higher-density Aceraceae group.",
+    );
+  }
+  if (n.includes("MAPLE")) {
+    return direct(
+      "Aceraceae >= 0.50 spg",
+      "Family fallback",
+      "Unresolved maple cultivar mapped to the higher-density Aceraceae group.",
+    );
+  }
+
+
+  if (
+    n.includes("GREEN ASH") ||
+    n.includes("BLACK ASH") ||
+    n.includes("RED ASH") ||
+    n.includes("ASH SPP") ||
+    n.includes("PATMORE ASH")
+  ) {
+    return direct("Oleaceae < 0.55 spg", "Species/common-name fallback");
+  }
+  if (n.includes("WHITE ASH") || n.includes("BLUE ASH") || n.includes("EUROPEAN ASH")) {
+    return direct("Oleaceae >= 0.55 spg", "Species/common-name fallback");
+  }
+  if (n.includes("LILAC")) {
+    return direct(
+      "Oleaceae >= 0.55 spg",
+      "Family fallback",
+      "Lilac entries mapped to Oleaceae high-specific-gravity group.",
+    );
+  }
+
+
+  if (n.includes("ELM") || n.includes("ZELKOVA") || n.includes("ZERKOVA")) {
+    return direct(
+      mixedHardwoodTaxon,
+      "Family fallback",
+      "Elm and zelkova entries mapped to the mixed hardwood equation that includes Ulmaceae.",
+    );
+  }
+
+
+  if (n.includes("OAK") || n.includes("BEECH") || n.includes("CHESTNUT")) {
+    return direct("Fagaceae, deciduous", "Family/species fallback");
+  }
+
+
+  if (
+    n.includes("WALNUT") ||
+    n.includes("LOCUST") ||
+    n.includes("COFFEE TREE") ||
+    n.includes("YELLOW WOOD") ||
+    n.includes("LABURNUM") ||
+    n.includes("RED BUD") ||
+    n.includes("PAGODA") ||
+    n.includes("PEA SHRUB")
+  ) {
+    return direct(
+      "Fabaceae/Juglandaceae, other",
+      "Family fallback",
+      "Fabaceae or non-Carya Juglandaceae entry mapped to the corresponding Table 5 group.",
+    );
+  }
+  if (n.includes("HICKORY")) {
+    return direct("Fabaceae/Juglandaceae, Carya", "Direct/common-name match");
+  }
+
+
+  if (
+    n.includes("LINDEN") ||
+    n.includes("BASSWOOD") ||
+    n.includes("HORSE CHESTNUT") ||
+    n.includes("BUCKEYE")
+  ) {
+    return direct("Hippocastanaceae/Tiliaceae", "Family fallback");
+  }
+
+
+  if (n.includes("MAGNOLIA") || n.includes("TULIP TREE")) {
+    return direct("Magnoliaceae", "Family fallback");
+  }
+
+
+  if (
+    n.includes("DOGWOOD") ||
+    n.includes("SERVICEBERRY") ||
+    n.includes("CHERRY") ||
+    n.includes("PLUM") ||
+    n.includes("CRAB APPLE") ||
+    n.includes("APPLE CRAB") ||
+    n === "APPLE" ||
+    n.includes("COMMON APPLE") ||
+    n.includes("PEAR") ||
+    n.includes("HAWTHORN") ||
+    n.includes("MOUNTAIN ASH") ||
+    n.includes("ALMOND")
+  ) {
+    return direct(
+      mixedHardwoodTaxon,
+      "Family fallback",
+      "Rosaceae or Cornaceae-type ornamental entry mapped to the mixed hardwood equation.",
+    );
+  }
+
+
+  if (n.includes("POPLAR")) {
+    if (n.includes("BALSAM POPLAR")) {
+      return direct("Salicaceae < 0.35 spg", "Direct/common-name match");
+    }
+    return direct(
+      "Salicaceae >= 0.35 spg",
+      "Genus fallback",
+      "Poplar/aspen/cottonwood entry mapped to the higher-specific-gravity Salicaceae group.",
+    );
+  }
+  if (n.includes("WILLOW")) {
+    return direct("Salicaceae >= 0.35 spg", "Genus fallback");
+  }
+
+
+  if (n.includes("BIRCH")) {
+    if (n.includes("YELLOW BIRCH") || n.includes("RIVER BIRCH") || n.includes("EUROPEAN BIRCH")) {
+      return direct("Betulaceae 0.50-0.59 spg", "Species/common-name fallback");
+    }
+    return direct("Betulaceae 0.40-0.49 spg", "Species/common-name fallback");
+  }
+  if (n.includes("ALDER")) {
+    return direct("Betulaceae < 0.40 spg", "Family fallback");
+  }
+  if (n.includes("HORNBEAM") || n.includes("IRONWOOD") || n.includes("BLUE BEECH")) {
+    return direct("Betulaceae >= 0.60 spg", "Family fallback");
+  }
+  if (n.includes("HAZEL")) {
+    return direct("Betulaceae 0.50-0.59 spg", "Family fallback");
+  }
+
+
+  if (n.includes("PLANE")) {
+    return direct(
+      mixedHardwoodTaxon,
+      "Direct/family fallback",
+      "Plane tree entry mapped to the mixed hardwood equation that includes Platanaceae.",
+    );
+  }
+  if (n.includes("SASSAFRAS")) {
+    return direct(mixedHardwoodTaxon, "Direct/common-name match");
+  }
+  if (
+    n.includes("MULBERRY") ||
+    n.includes("HACKBERRY") ||
+    n.includes("CATALPA") ||
+    n.includes("GINKGO") ||
+    n.includes("KATSURA") ||
+    n.includes("SUMAC") ||
+    n.includes("SMOKE TREE") ||
+    n.includes("BUCKHORN") ||
+    n.includes("BUCKTHORN") ||
+    n.includes("BURNING BUSH") ||
+    n.includes("HIGHBUSH CRANBERRY") ||
+    n.includes("RUSSIAN OLIVE") ||
+    n.includes("CORK TREE") ||
+    n.includes("TREE OF HEAVEN") ||
+    n.includes("SPIRIREA") ||
+    n.includes("SPRIREA")
+  ) {
+    return direct(
+      mixedHardwoodTaxon,
+      "General hardwood fallback",
+      "Family not represented directly in Table 5; used the paper's mixed hardwood fallback approach.",
+    );
+  }
+  if (n.includes("SWEET GUM")) {
+    return direct("Hamamelidaceae", "Direct/common-name match");
+  }
+
+
+  return null;
+}
+
+
+function addTable(sheet, startCell, data, name) {
+  const rowCount = data.length;
+  const colCount = data[0].length;
+  const startCol = startCell.match(/[A-Z]+/)[0];
+  const startRow = Number(startCell.match(/\d+/)[0]);
+  const endColIndex = columnLabelToIndex(startCol) + colCount - 1;
+  const endCol = indexToColumnLabel(endColIndex);
+  const endRow = startRow + rowCount - 1;
+  return sheet.tables.add(`${startCell}:${endCol}${endRow}`, true, name);
+}
+
+
+function columnLabelToIndex(label) {
+  let result = 0;
+  for (const ch of label) {
+    result = result * 26 + (ch.charCodeAt(0) - 64);
+  }
+  return result;
+}
+
+
+function indexToColumnLabel(index) {
+  let n = index;
+  let label = "";
+  while (n > 0) {
+    const rem = (n - 1) % 26;
+    label = String.fromCharCode(65 + rem) + label;
+    n = Math.floor((n - 1) / 26);
+  }
+  return label;
+}
+
+
+await fs.mkdir(outputDir, { recursive: true });
+
+
+const uniqueNamesText = await fs.readFile(uniqueNamesPath, "utf16le");
+const uniqueNames = uniqueNamesText
+  .replace(/^\uFEFF/, "")
+  .split(/\r?\n/)
+  .map((line) => line.trim())
+  .filter(Boolean);
+
+
+const mappingRows = uniqueNames.map((name) => {
+  const mapped = mapBotdesc(name);
+  if (!mapped) {
+    throw new Error(`Unmatched BOTDESC value: ${name}`);
+  }
+  return [
+    mapped.botdesc,
+    mapped.taxon,
+    mapped.equation,
+    mapped.method,
+    mapped.note,
+    mapped.source,
+  ];
+});
+
+
+const input = await FileBlob.load(inputPath);
+const workbook = await SpreadsheetFile.importXlsx(input);
+const dataSheet = workbook.worksheets.getItemAt(0);
+const mappingSheet = workbook.worksheets.add("Species_Mapping");
+const dataLastRow = 200561;
+const mappingLastRow = mappingRows.length + 1;
+
+
+const mappingMatrix = [
+  [
+    "BOTDESC",
+    "Matched allometric taxon",
+    "Allometric equation",
+    "Match method",
+    "Match note",
+    "Source",
+  ],
+  ...mappingRows,
+];
+
+
+mappingSheet.getRange(`A1:F${mappingLastRow}`).values = mappingMatrix;
+mappingSheet.getRange("A1:F1").format = {
+  fill: "#1F4E78",
+  font: { bold: true, color: "#FFFFFF" },
+};
+mappingSheet.getRange("A:F").format.wrapText = true;
+mappingSheet.getRange("A:A").format.columnWidthPx = 220;
+mappingSheet.getRange("B:B").format.columnWidthPx = 200;
+mappingSheet.getRange("C:C").format.columnWidthPx = 300;
+mappingSheet.getRange("D:D").format.columnWidthPx = 160;
+mappingSheet.getRange("E:E").format.columnWidthPx = 320;
+mappingSheet.getRange("F:F").format.columnWidthPx = 220;
+mappingSheet.freezePanes.freezeRows(1);
+mappingSheet.getRange(`A1:F${mappingLastRow}`).format.autofitRows();
+addTable(mappingSheet, "A1", mappingMatrix, "SpeciesMapping");
+
+
+dataSheet.getRange("H1:K1").values = [[
+  "Matched allometric taxon",
+  "Allometric equation",
+  "Match method",
+  "Match note",
+]];
+dataSheet.getRange("H1:K1").format = {
+  fill: "#0F766E",
+  font: { bold: true, color: "#FFFFFF" },
+};
+
+
+dataSheet.getRange("H2").formulas = [[
+  `=IF(D2="","",XLOOKUP(D2,Species_Mapping!$A$2:$A$${mappingLastRow},Species_Mapping!$B$2:$B$${mappingLastRow},""))`,
+]];
+dataSheet.getRange("I2").formulas = [[
+  `=IF(D2="","",XLOOKUP(D2,Species_Mapping!$A$2:$A$${mappingLastRow},Species_Mapping!$C$2:$C$${mappingLastRow},""))`,
+]];
+dataSheet.getRange("J2").formulas = [[
+  `=IF(D2="","",XLOOKUP(D2,Species_Mapping!$A$2:$A$${mappingLastRow},Species_Mapping!$D$2:$D$${mappingLastRow},""))`,
+]];
+dataSheet.getRange("K2").formulas = [[
+  `=IF(D2="","",XLOOKUP(D2,Species_Mapping!$A$2:$A$${mappingLastRow},Species_Mapping!$E$2:$E$${mappingLastRow},""))`,
+]];
+
+
+dataSheet.getRange(`H2:H${dataLastRow}`).fillDown();
+dataSheet.getRange(`I2:I${dataLastRow}`).fillDown();
+dataSheet.getRange(`J2:J${dataLastRow}`).fillDown();
+dataSheet.getRange(`K2:K${dataLastRow}`).fillDown();
+
+
+dataSheet.getRange("H:K").format.wrapText = true;
+dataSheet.getRange("H:H").format.columnWidthPx = 190;
+dataSheet.getRange("I:I").format.columnWidthPx = 300;
+dataSheet.getRange("J:J").format.columnWidthPx = 150;
+dataSheet.getRange("K:K").format.columnWidthPx = 320;
+dataSheet.freezePanes.freezeRows(1);
+
+
+const preview = await workbook.inspect({
+  kind: "table",
+  range: `${dataSheet.name}!A1:K12`,
+  include: "values,formulas",
+  tableMaxRows: 12,
+  tableMaxCols: 11,
+});
+
+
+const mappingPreview = await workbook.inspect({
+  kind: "table",
+  range: `Species_Mapping!A1:F12`,
+  include: "values,formulas",
+  tableMaxRows: 12,
+  tableMaxCols: 6,
+});
+
+
+const formulaErrors = await workbook.inspect({
+  kind: "match",
+  searchTerm: "#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A",
+  options: { useRegex: true, maxResults: 100 },
+  summary: "formula error scan",
+});
+
+
+for (const sheetName of [dataSheet.name, "Species_Mapping"]) {
+  const rendered = await workbook.render({
+    sheetName,
+    autoCrop: "all",
+    scale: sheetName === dataSheet.name ? 1.0 : 1.2,
+    format: "png",
+  });
+  await fs.writeFile(
+    path.join(outputDir, `${sheetName}.png`),
+    new Uint8Array(await rendered.arrayBuffer()),
+  );
+}
+
+
+const xlsx = await SpreadsheetFile.exportXlsx(workbook);
+await xlsx.save(outputPath);
+
+
+console.log("Data preview:");
+console.log(preview.ndjson);
+console.log("Mapping preview:");
+console.log(mappingPreview.ndjson);
+console.log("Formula errors:");
+console.log(formulaErrors.ndjson);
+console.log(`Saved: ${outputPath}`);
